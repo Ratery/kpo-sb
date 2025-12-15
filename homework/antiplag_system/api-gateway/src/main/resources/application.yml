@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+integration:
+  storage-url: ${STORAGE_URL:http://file-storage-service:8081}
+  analysis-url: ${ANALYSIS_URL:http://file-analysis-service:8082}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
